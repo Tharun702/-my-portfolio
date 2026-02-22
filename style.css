@@ -1,0 +1,117 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+header{
+    background: #111;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+header h1{
+    font-size: 22px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    transition: 0,3s;
+}
+nav a:hover{
+    color: aqua;
+}
+.home{
+    height: 720px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+
+}
+.home h1{
+    margin-bottom: 20px;
+}
+.home p{
+    margin-bottom: 20px;
+}
+.home a{
+    color: white;
+    text-decoration: none;
+    background: black;
+    padding: 20px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.home a:hover{
+    color: aqua;
+}
+.section{
+    padding: 60px 80px;
+}
+.section h2{
+    color: rgb(7, 66, 66);
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.one div{
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 8px solid aqua;
+}
+.two div{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.two div:hover
+{
+    transform:translateX(-5px) ;
+}
+.three div{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: 0.5s;
+
+}
+.three div:hover{
+    transform: translateY(-5px);
+}
+.four{
+    text-align: center;
+}
+#contact h5{
+    margin: 10px 0;
+    font-weight: 400;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
